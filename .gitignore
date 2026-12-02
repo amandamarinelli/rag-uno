@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / config
+.env
+.env.*
+!.env.example
+
+# RAG artifacts (regenerable)
+.index/
+*.faiss
+*.sqlite3
+chroma/
+
+# Official rules source files (copyrighted; add locally)
+data/raw/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
